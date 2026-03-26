@@ -1,0 +1,11 @@
+site_name: ML Tutorials
+
+nav:
+  - Home: index.md
+  - Policy Gradients:
+      - Intro: Policy Gradients/intro.md
+      - REINFROCE: Policy Gradients/reinforce.md
+      # - Theory: Policy Gradients/theory.md
+      # - Examples: Policy Gradients/examples.md
+theme:
+  name: material
